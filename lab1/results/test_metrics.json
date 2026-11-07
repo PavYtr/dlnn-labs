@@ -1,0 +1,8 @@
+{
+  "config": "F",
+  "seed": 29,
+  "epoch": 100,
+  "test_loss": 0.13138487935066223,
+  "test_accuracy": 0.949999988079071,
+  "test_size": 480
+}
