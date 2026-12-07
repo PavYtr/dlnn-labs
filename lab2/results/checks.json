@@ -1,0 +1,64 @@
+{
+  "architecture": [
+    {
+      "config": "A",
+      "logits": "(4, 10)",
+      "loss": 2.3425722122192383,
+      "finite_gradients": true,
+      "convolutions": 0
+    },
+    {
+      "config": "B",
+      "logits": "(4, 10)",
+      "loss": 2.2785630226135254,
+      "finite_gradients": true,
+      "convolutions": 2
+    },
+    {
+      "config": "C",
+      "logits": "(4, 10)",
+      "loss": 2.2421507835388184,
+      "finite_gradients": true,
+      "convolutions": 2
+    },
+    {
+      "config": "E",
+      "logits": "(4, 10)",
+      "loss": 2.28067946434021,
+      "finite_gradients": true,
+      "convolutions": 14
+    },
+    {
+      "config": "F",
+      "logits": "(4, 10)",
+      "loss": 2.4255166053771973,
+      "finite_gradients": true,
+      "convolutions": 14
+    }
+  ],
+  "blocks": [
+    {
+      "config": "E",
+      "max_error": 0.0,
+      "first_channel": 0.0,
+      "other_channels": 0.0
+    },
+    {
+      "config": "F",
+      "max_error": 0.0,
+      "first_channel": 0.5,
+      "other_channels": 0.0
+    }
+  ],
+  "initial_states_equal": true,
+  "batch_hashes": {
+    "A": "b0d597686ec831b33e3bccd642eed5185f99d5527bdca1308ce57e0293e4736d",
+    "B": "b0d597686ec831b33e3bccd642eed5185f99d5527bdca1308ce57e0293e4736d",
+    "C": "b0d597686ec831b33e3bccd642eed5185f99d5527bdca1308ce57e0293e4736d",
+    "D": "f1bd460beb9ccf90bd1dda1bf05d0bb0400ecf3406b180417d906ba5b4b4a419",
+    "E": "f1bd460beb9ccf90bd1dda1bf05d0bb0400ecf3406b180417d906ba5b4b4a419",
+    "F": "f1bd460beb9ccf90bd1dda1bf05d0bb0400ecf3406b180417d906ba5b4b4a419"
+  },
+  "steps_per_epoch": 79,
+  "train_validation_overlap": 0
+}

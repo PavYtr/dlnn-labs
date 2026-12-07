@@ -1,0 +1,7 @@
+{
+  "config": "C",
+  "epoch": 7,
+  "size": 10000,
+  "test_loss": 0.39824394483566283,
+  "test_accuracy": 0.866
+}
