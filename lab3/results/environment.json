@@ -1,0 +1,34 @@
+{
+  "python": "3.13.7",
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "device": "cpu",
+  "cpu_threads": 1,
+  "cpu_interop_threads": 11,
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "precision": "float32",
+  "AMP": false,
+  "TF32": false,
+  "deterministic_algorithms": true,
+  "data_seeds": {
+    "train": 3101,
+    "validation": 3102,
+    "test": 3103
+  },
+  "model_seed": 11,
+  "batch_seed": 29,
+  "epochs": 16,
+  "batch_size": 128,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "parameter_groups": "all parameters"
+  }
+}
