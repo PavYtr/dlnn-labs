@@ -1,0 +1,87 @@
+{
+  "A": {
+    "batch": [
+      10,
+      3,
+      224,
+      224
+    ],
+    "logits": [
+      10,
+      10
+    ],
+    "head_cls": 0.0,
+    "cls_patch": 8.990326881408691,
+    "nonzero_grad": {
+      "head": true
+    },
+    "changed": [
+      "head.weight",
+      "head.bias"
+    ],
+    "frozen_unchanged": true,
+    "frozen_grad_absent": true,
+    "trainable_grad_finite": true
+  },
+  "B": {
+    "batch": [
+      10,
+      3,
+      224,
+      224
+    ],
+    "logits": [
+      10,
+      10
+    ],
+    "head_cls": 0.0,
+    "cls_patch": 8.990326881408691,
+    "nonzero_grad": {
+      "head": true,
+      "blocks.11": true
+    },
+    "changed": [
+      "blocks.11.norm1.weight",
+      "blocks.11.norm1.bias",
+      "blocks.11.attn.qkv.weight",
+      "blocks.11.attn.qkv.bias",
+      "blocks.11.attn.proj.weight",
+      "blocks.11.attn.proj.bias",
+      "blocks.11.norm2.weight",
+      "blocks.11.norm2.bias",
+      "blocks.11.mlp.fc1.weight",
+      "blocks.11.mlp.fc1.bias",
+      "blocks.11.mlp.fc2.weight",
+      "blocks.11.mlp.fc2.bias",
+      "head.weight",
+      "head.bias"
+    ],
+    "frozen_unchanged": true,
+    "frozen_grad_absent": true,
+    "trainable_grad_finite": true
+  },
+  "C": {
+    "batch": [
+      10,
+      3,
+      224,
+      224
+    ],
+    "logits": [
+      10,
+      10
+    ],
+    "head_cls": 0.0,
+    "cls_patch": 4.271912574768066,
+    "nonzero_grad": {
+      "head": true
+    },
+    "changed": [
+      "head.weight",
+      "head.bias"
+    ],
+    "frozen_unchanged": true,
+    "frozen_grad_absent": true,
+    "trainable_grad_finite": true
+  }
+}

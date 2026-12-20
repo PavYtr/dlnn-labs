@@ -1,0 +1,29 @@
+{
+  "A": {
+    "epoch": 5,
+    "val_accuracy": 0.7466666666666667,
+    "trainable": 1930,
+    "seconds": 23.19733029208146,
+    "test_loss": 0.881127592086792,
+    "test_accuracy": 0.748,
+    "test_correct": 748
+  },
+  "B": {
+    "epoch": 2,
+    "val_accuracy": 0.8166666666666667,
+    "trainable": 446794,
+    "seconds": 25.798822000157088,
+    "test_loss": 0.5322576472163201,
+    "test_accuracy": 0.804,
+    "test_correct": 804
+  },
+  "C": {
+    "epoch": 5,
+    "val_accuracy": 0.34,
+    "trainable": 1930,
+    "seconds": 23.232947541982867,
+    "test_loss": 1.9067203073501586,
+    "test_accuracy": 0.323,
+    "test_correct": 323
+  }
+}
